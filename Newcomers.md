@@ -5,3 +5,6 @@ The Digital Nomads Madeira [Slack Group](https://digitalnomadsmadeira.slack.com/
 
 ## Inofficial Whatsapp / Facebook Groups
 People like to organize hikes & partying in spontaneous Whatsapp groups. So keep your eyes open for invites.
+
+## Useful Links
+* https://www.visitmadeira.pt/en-gb/useful-info/corona-virus-(covid-19)/information-to-visitors-(covid-19)
