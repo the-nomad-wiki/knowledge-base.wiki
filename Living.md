@@ -1,3 +1,4 @@
+Housing, Accommodations, Real Estate
 
 # Platforms
 * [idealista](https://www.idealista.pt/en/arrendar-casas/madeira-ilha/mapa)
