@@ -16,8 +16,8 @@ The Digital Nomads Madeira [Slack Group](https://digitalnomadsmadeira.slack.com/
 
 ## Inofficial
 People like to organize hikes & partying in spontaneous Whatsapp / Facebook groups. So keep your eyes open for invites.
+Some are collected here - but no guarantee that the list is up to date.
 ### Whatsapp Groups
-(no guarantee that the list is up to date)
 * [Digital Nomads Madeira ®️](https://chat.whatsapp.com/LlgM8EOJ5sDKWAxI0ZIfaH)
 * [Remote East Coasters](https://chat.whatsapp.com/GQGcX3sa7Zf0MJbwORkjft)
 * [Padel/Tennis](https://chat.whatsapp.com/JhuPyieJG048nBie3KUmS6)
