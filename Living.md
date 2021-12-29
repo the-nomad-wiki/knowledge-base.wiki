@@ -7,4 +7,3 @@ Housing, Accommodations, Real Estate
 
 ## Real-Estate companies
 Local companies that offer flats for rental
-* 
