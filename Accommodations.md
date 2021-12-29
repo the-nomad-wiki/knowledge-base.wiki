@@ -1,4 +1,4 @@
-# Accommodations & Housing
+
 
 ## Links
 * [idealista](https://www.idealista.pt/en/arrendar-casas/madeira-ilha/mapa)
