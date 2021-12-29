@@ -16,6 +16,26 @@ The Digital Nomads Madeira [Slack Group](https://digitalnomadsmadeira.slack.com/
 
 ## Inofficial
 People like to organize hikes & partying in spontaneous Whatsapp / Facebook groups. So keep your eyes open for invites.
+### Whatsapp Groups
+(no guarantee that the list is up to date)
+* [Digital Nomads Madeira ®️](https://chat.whatsapp.com/LlgM8EOJ5sDKWAxI0ZIfaH)
+* [Remote East Coasters](https://chat.whatsapp.com/GQGcX3sa7Zf0MJbwORkjft)
+* [Padel/Tennis](https://chat.whatsapp.com/JhuPyieJG048nBie3KUmS6)
+* [AcroYoga Madeira](https://chat.whatsapp.com/Ie0iGRF3WRMHJBrxkMzJFV)
+* [Hiking Trips](https://chat.whatsapp.com/H91T7Fhh0sGC0o3xt72Nyu)
+* [Mad'eat'ira](https://chat.whatsapp.com/GoipCv3L7s37hv3qrgUtIM) (Foody Group)
+* [Charity Madeira](https://chat.whatsapp.com/Hi48A3z2oTvCgCtPIaQ1C2)
+* [Plant Based Madeira](https://chat.whatsapp.com/BnNw8fkBcpAF5DMGiksI4D)
+* [Funchal Dog Volunteering](https://chat.whatsapp.com/E789LwPQGob06srIRJcd35)
+* [TAX/Residency Madeira](https://chat.whatsapp.com/JlEG36VF4Us8yYsMV66bYI)
+* [Frisbee Workshop](https://chat.whatsapp.com/JY22dyIayO8JTJskSBkfE4)
+* [Meditation ❤️ Ponta do Sol](https://chat.whatsapp.com/DrezjzljSLA02mVNOkZY74)
+
+
+### Facebook Groups
+* [Madeira Fitness Friends](https://www.facebook.com/groups/804671576962486/?ref=share)
+* [Madeira Islands Cheap Travels](https://www.facebook.com/groups/1619153098366382)
+* [https://www.facebook.com/groups/expatsinmadeira/permalink/4483167795099758/](https://www.facebook.com/groups/expatsinmadeira/permalink/4483167795099758/)
 
 # Transportation
 Uber is not available on the Island, but there're some alternatives:
