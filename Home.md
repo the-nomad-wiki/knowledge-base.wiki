@@ -6,6 +6,9 @@ With infos for/about:
 * (Co-)[[Living]] & Accommodations
 * [[Miscellaneous]]
 
+It's considered a community project, where everyone is free to contribute.
+
+
 # Communities & Groups
 ## Official
 The Digital Nomads Madeira [Slack Group](https://digitalnomadsmadeira.slack.com/) is a good start to get in contact with others. Check for events and meetups. Ask for recommendations.
@@ -15,9 +18,11 @@ The Digital Nomads Madeira [Slack Group](https://digitalnomadsmadeira.slack.com/
 People like to organize hikes & partying in spontaneous Whatsapp / Facebook groups. So keep your eyes open for invites.
 
 # Transportation
-Uber is not available on the Island, but there's a good alternative:
+Uber is not available on the Island, but there're some alternatives:
 * [Bolt](https://bolt.eu/)
 * [Taxiin](https://www.taxiin.pt/)
+* local buses (the yellow ones)
+  * It's cheaper if you buy a Girocard upfront in a Kiosk / Tabacaria
 
 
 # Links
