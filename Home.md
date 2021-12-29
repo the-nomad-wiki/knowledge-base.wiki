@@ -35,7 +35,7 @@ People like to organize hikes & partying in spontaneous Whatsapp / Facebook grou
 ### Facebook Groups
 * [Madeira Fitness Friends](https://www.facebook.com/groups/804671576962486/?ref=share)
 * [Madeira Islands Cheap Travels](https://www.facebook.com/groups/1619153098366382)
-* [https://www.facebook.com/groups/expatsinmadeira/permalink/4483167795099758/](https://www.facebook.com/groups/expatsinmadeira/permalink/4483167795099758/)
+* [Madeira Expat Community](https://www.facebook.com/groups/expatsinmadeira/permalink/4483167795099758/)
 
 # Transportation
 Uber is not available on the Island, but there're some alternatives:
