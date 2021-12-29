@@ -3,5 +3,5 @@ This Wiki tries to collect all useful information for all nomads on the island.
 With infos for/about:
 * [[Newcomers]]
 * [[Rentals]]
-* [[Living]]
+* (Co-)[[Living]] & Accomodations
 * [[Miscellaneous]]
