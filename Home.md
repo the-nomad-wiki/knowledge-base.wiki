@@ -30,6 +30,7 @@ Some are collected here - but no guarantee that the list is up to date.
 * [TAX/Residency Madeira](https://chat.whatsapp.com/JlEG36VF4Us8yYsMV66bYI)
 * [Frisbee Workshop](https://chat.whatsapp.com/JY22dyIayO8JTJskSBkfE4)
 * [Meditation ❤️ Ponta do Sol](https://chat.whatsapp.com/DrezjzljSLA02mVNOkZY74)
+* [Madeira Property 2](https://chat.whatsapp.com/I8SUosvMttdFvQC7htULyU)
 
 
 ###### Facebook Groups
