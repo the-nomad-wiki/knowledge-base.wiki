@@ -1,10 +1,3 @@
-
-* [[Rentals]]
-* (Co-)[[Living]] & Accommodations
-* [[Miscellaneous]]
-
-
-
 ## Communities & Groups
 #### Official
 The Digital Nomads Madeira [Slack Group](https://digitalnomadsmadeira.slack.com/) is a good start to get in contact with others. Check for events and meetups. Ask for recommendations.
@@ -40,6 +33,56 @@ Uber is not available on the Island, but there're some alternatives:
 * [Taxiin](https://www.taxiin.pt/)
 * local buses (the yellow ones)
   * It's cheaper if you buy a Girocard upfront in a Kiosk / Tabacaria
+
+## Housing
+Housing, Accommodations, Real Estate
+
+### Platforms
+* [idealista](https://www.idealista.pt/en/arrendar-casas/madeira-ilha/mapa)
+* [Flatio](https://www.flatio.com/s/Madeira_Island?latLng=32.3861374,-17.5032303,33.1352774,-16.4157143&zoom=10)
+
+### Real-Estate companies
+Local companies that offer flats for rental
+<TBD>
+
+
+## Hikes- & Outdoor activities
+### Levadas
+* https://walkmeguide.com/en/10-best-hiking-trails/
+
+### Hikes
+* ...
+
+### App recommendations
+* http://walkmeguide.com/en/ - local / madeirian hiking app
+* https://www.alltrails.com/ - international hiking app
+
+
+## Miscellaneous
+### Google Maps Lists
+These lists are crowd sourced by Nomads for Nomads. Feel free to contribute, as well. =)
+* [Poncha Places](https://goo.gl/maps/tzaFLUUeYauyBJkX6)
+* [Food Places](https://goo.gl/maps/qzyrVZ28jqmrFimd9)
+* [Hangout Places](https://goo.gl/maps/zTzfzdy5GUqa9ynC8) - Bars, Places for hanging out
+* [Sightseeing](https://goo.gl/maps/nHbXMr6bwZEuqbQj6)
+* [Overrated Places](https://goo.gl/maps/EuYxkotdSv6f7UvF6) - Tourist Traps (expensive & bad) 
+
+### Google Calendars
+Calendars of the "official" Digital Nomads Madeira Community.
+* [Activities Funchal Area](https://calendar.google.com/calendar/embed?src=gv9j3837lco171eq7c7e30hlco%40group.calendar.google.com&ctz=Europe%2FBerlin)
+* [Activities Ponta Do Sol / Calheta](https://calendar.google.com/calendar/embed?src=tp9232kphb6bv81giusismq10c%40group.calendar.google.com&ctz=Europe%2FBerlin)
+
+## Rentals
+### Cars
+Local rental companies
+* [Five Rent a Car](https://www.five-rentacar.com/pt/)
+  * Small and nice rental service
+  * They deliver also the car to your flat & pick it also up there, if you want
+* [7M](https://www.7mrentacar.com/)
+  * They have multiple branches around Funchal
+* [Auto Rent a Car](https://www.autorentacar.net/en/tarifas)
+  * Small and nice rental service - really nice people
+  * They deliver also the car to your flat & pick it also up there, if you want
 
 
 ## Links
