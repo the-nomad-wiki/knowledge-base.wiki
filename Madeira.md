@@ -20,6 +20,8 @@ Some are collected here - but no guarantee that the list is up to date.
 * [Frisbee Workshop](https://chat.whatsapp.com/JY22dyIayO8JTJskSBkfE4)
 * [Meditation ❤️ Ponta do Sol](https://chat.whatsapp.com/DrezjzljSLA02mVNOkZY74)
 * [Madeira Property 2](https://chat.whatsapp.com/I8SUosvMttdFvQC7htULyU)
+* [Madeira Hiking](https://chat.whatsapp.com/F4SPIYSDtyn9UoVh30b2QB)
+* [Helping Hands](https://chat.whatsapp.com/HYE7PA8Px9WIElxRUS2YNx) - If you want to give away things
 
 
 ###### Facebook Groups
