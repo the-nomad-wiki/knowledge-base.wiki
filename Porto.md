@@ -1,1 +1,6 @@
-https://l.facebook.com/l.php?u=https%3A%2F%2Fchat.whatsapp.com%2FJt1LjpK855AGSTpIti3kzj%3Ffbclid%3DIwAR2CW8Pgk4HCDenI5k9keQdxs5DayapjZfZh7riRAG3h6ff5wgmU70CuKwQ&h=AT1iB3cooCfHjGqw0DnK_2V_TctowMx14mcCAcQSRZcFwzz7SYueVQdc1P2wJqatspqjGjk7Iv0YC7sLqWzVlLiICBVFRcCIPo-KOCHPd-2-GKq2nt3ElE2fhzu9q8UqE7hx0nzIVQ
+## Communities & Groups
+#### Whatsapp Groups
+* [Porto Internationals](https://chat.whatsapp.com/Jt1LjpK855AGSTpIti3kzj)
+
+#### Telegram Groups
+* [Porto Internationals](https://t.me/joinchat/O-2hglhIWN9jHxWXaOR5rg)
