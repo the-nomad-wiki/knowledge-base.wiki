@@ -129,6 +129,13 @@ Local rental companies
 * [Surf Forcast](https://www.surf-forecast.com/breaks/Fajada-Areia/forecasts/latest)
 * [Surf Spots](https://goo.gl/maps/M7GR74UiRK8bq5sX8) (not just Madeira)
 
+## Surfspots on Madeira
+(from easier -> harder)
+1. Machico
+2. Seixal
+3. Praia da Alagoa
+4. Maiata
+
 ### Webcams
 For surfing & hiking
 * [Webcamtaxi (Madeira)](https://www.webcamtaxi.com/en/portugal/madeira.html)
