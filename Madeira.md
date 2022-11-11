@@ -66,6 +66,8 @@ Uber is not available on the Island, but there're some alternatives:
 
 # Housing
 Housing, Accommodations, Real Estate
+## Special Offers for Nomads
+* ...
 
 ## Platforms
 * [idealista](https://www.idealista.pt/en/arrendar-casas/madeira-ilha/mapa)
@@ -97,6 +99,7 @@ These lists are crowd sourced by Nomads for Nomads. Feel free to contribute, as 
 * [Sightseeing](https://goo.gl/maps/xDPzJXHeC4KrPRas8)
 * [Overrated Places](https://goo.gl/maps/jeUPQbipoCJQr9rdA) - Tourist Traps (expensive & bad) 
 * [Surf Spots](https://goo.gl/maps/M7GR74UiRK8bq5sX8)
+* [CoWorking Places](https://goo.gl/maps/fQHE4PsJ9MLr3b76A)
 
 ## Google Calendars
 Calendars of the "official" Digital Nomads Madeira Community.
