@@ -9,6 +9,7 @@ Some are collected here - but no guarantee that the list is up to date.
 ### Whatsapp Groups
 * [Digital Nomads Madeira ®️](https://chat.whatsapp.com/LlgM8EOJ5sDKWAxI0ZIfaH)
 * [Remote East Coasters](https://chat.whatsapp.com/GQGcX3sa7Zf0MJbwORkjft)
+* [Purple Friday Lifts](https://chat.whatsapp.com/J9l1GUjD7P04LlIqrZlaU7)
 * [Padel/Tennis](https://chat.whatsapp.com/JhuPyieJG048nBie3KUmS6)
 * [AcroYoga Madeira](https://chat.whatsapp.com/Ie0iGRF3WRMHJBrxkMzJFV)
 * [Hiking Trips](https://chat.whatsapp.com/H91T7Fhh0sGC0o3xt72Nyu)
@@ -128,6 +129,9 @@ Local rental companies
 * [Around Freedom](https://www.aroundfreedom.pt/surfing.html) - Surf school in Machico (also for Kids & Teenies)
 * [Surf Forcast](https://www.surf-forecast.com/breaks/Fajada-Areia/forecasts/latest)
 * [Surf Spots](https://goo.gl/maps/M7GR74UiRK8bq5sX8) (not just Madeira)
+* Also checkout the Surf WhatsApp groups:
+  * [Surfbuddies Madeira](https://chat.whatsapp.com/JPLTIf2IwlRAAoQxClfu4a) - small but very helpful community
+  * [Surfing Madeira](https://chat.whatsapp.com/JjWOyZThuN5F4Mwvs1drui)
 
 ## Surfspots on Madeira
 (sorted from easier -> harder)
