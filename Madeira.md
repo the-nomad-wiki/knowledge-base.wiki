@@ -115,8 +115,8 @@ Local rental companies
   * They deliver also the car to your flat & pick it also up there, if you want
 
 # Surfing
-* [Surf School & Equipment](https://www.surfingmadeira.com/services-1) - they also transport you to the surf spots from Funchal
-
+* [Surfingmadeira](https://www.surfingmadeira.com/services-1) - Surf School & Equipment. They also transport you to the surf spots from Funchal
+* [Around Freedom](https://www.aroundfreedom.pt/surfing.html) - Surf school (also for Kids & Teenies)
 * [Surf Forcast](https://www.surf-forecast.com/breaks/Fajada-Areia/forecasts/latest)
 ### Webcams
 For surfing & hiking
