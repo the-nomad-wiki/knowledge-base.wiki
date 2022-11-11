@@ -132,7 +132,7 @@ Local rental companies
 ## Surfspots on Madeira
 (sorted from easier -> harder)
 1. Machico
-2. Seixal
+2. Seixal (the only with sandy beach - all others a stony beaches)
 3. Praia da Alagoa
 4. Maiata
 
