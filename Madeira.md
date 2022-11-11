@@ -118,3 +118,5 @@ Local rental companies
 ## Links
 * Digital Nomads Madeira Island [Homepage](https://digitalnomads.startupmadeira.eu/)
 * [Covid News](https://www.visitmadeira.pt/en-gb/useful-info/corona-virus-(covid-19)/information-to-visitors-(covid-19) )
+* [Live Webcams](https://www.youtube.com/c/MadeiraWebLive) (e.g. for checking the surfing weather)
+* [Surf Forcast](https://www.surf-forecast.com/breaks/Fajada-Areia/forecasts/latest)
