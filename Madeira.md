@@ -130,7 +130,7 @@ Local rental companies
 * [Surf Spots](https://goo.gl/maps/M7GR74UiRK8bq5sX8) (not just Madeira)
 
 ## Surfspots on Madeira
-(from easier -> harder)
+(sorted from easier -> harder)
 1. Machico
 2. Seixal
 3. Praia da Alagoa
