@@ -100,7 +100,7 @@ Local companies that offer flats for rental
 These lists are crowd sourced by Nomads for Nomads. Feel free to contribute, as well. =)
 * [Poncha Places](https://goo.gl/maps/UeneCyZK2vrS14G1A)
 * [Food Places](https://goo.gl/maps/JYDAiuS4CEgCuJNV9)
-* [Hangouts](https://goo.gl/maps/skpTH7himJ34wa8H9) - Bars, Places for hanging out
+* [Hangouts](https://goo.gl/maps/skpTH7himJ34wa8H9) - Bars, Places for hanging out, Partayy 🥳
 * [Sightseeing](https://goo.gl/maps/xDPzJXHeC4KrPRas8)
 * [Overrated Places](https://goo.gl/maps/jeUPQbipoCJQr9rdA) - Tourist Traps (expensive & bad) 
 * [Surf Spots](https://goo.gl/maps/M7GR74UiRK8bq5sX8)
