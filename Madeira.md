@@ -96,6 +96,7 @@ These lists are crowd sourced by Nomads for Nomads. Feel free to contribute, as 
 * [Hangouts](https://goo.gl/maps/skpTH7himJ34wa8H9) - Bars, Places for hanging out
 * [Sightseeing](https://goo.gl/maps/xDPzJXHeC4KrPRas8)
 * [Overrated Places](https://goo.gl/maps/jeUPQbipoCJQr9rdA) - Tourist Traps (expensive & bad) 
+* [Surf Spots](https://goo.gl/maps/M7GR74UiRK8bq5sX8)
 
 ## Google Calendars
 Calendars of the "official" Digital Nomads Madeira Community.
@@ -118,6 +119,8 @@ Local rental companies
 * [Surfingmadeira](https://www.surfingmadeira.com/services-1) - Surf School & Equipment. They also transport you to the surf spots from Funchal
 * [Around Freedom](https://www.aroundfreedom.pt/surfing.html) - Surf school (also for Kids & Teenies)
 * [Surf Forcast](https://www.surf-forecast.com/breaks/Fajada-Areia/forecasts/latest)
+* [Surf Spots](https://goo.gl/maps/M7GR74UiRK8bq5sX8) (not just Madeira)
+
 ### Webcams
 For surfing & hiking
 * [Webcamtaxi (Madeira)](https://www.webcamtaxi.com/en/portugal/madeira.html)
