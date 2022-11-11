@@ -67,7 +67,12 @@ Uber is not available on the Island, but there're some alternatives:
 # Housing
 Housing, Accommodations, Real Estate
 ## Special Offers for Nomads
-* ...
+* [Vila Baleira](https://g.page/vila-baleira-funchal?share)
+  * have a offer for 900,-/month for nomads (not publicly announced)
+  * just call them & tell you want to take it ;)
+* [NEXT Hotel](https://g.page/NextHotel?share)
+  * they have a inofficial offer for 2000-ish/month
+  * Write Bogdan D (a nomad) on WhatsApp - it's only possible via him
 
 ## Platforms
 * [idealista](https://www.idealista.pt/en/arrendar-casas/madeira-ilha/mapa)
