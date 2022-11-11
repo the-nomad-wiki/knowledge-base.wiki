@@ -47,6 +47,10 @@ Some are collected here - but no guarantee that the list is up to date.
 * [Madeira Crypto People ](https://chat.whatsapp.com/FNdnemLR1XlD9KvItyknbJ)
 * [SOMA Breathwork Tribe](https://chat.whatsapp.com/JCvSRnrPdKl8zS7V5Crzlt)
 
+###### Telegram Groups
+* [Digital Nomads Madeira](https://t.me/joinchat/GVZ4_Q3EPB4hGpoL)
+* [Remote Eastcoasters Madeira](https://t.me/+NmVXQk67osFiM2Vk)
+
 
 ###### Facebook Groups
 * [Madeira Fitness Friends](https://www.facebook.com/groups/804671576962486/?ref=share)
