@@ -87,11 +87,11 @@ Local companies that offer flats for rental
 ## Miscellaneous
 ### Google Maps Lists
 These lists are crowd sourced by Nomads for Nomads. Feel free to contribute, as well. =)
-* [Poncha Places](https://goo.gl/maps/tzaFLUUeYauyBJkX6)
-* [Food Places](https://goo.gl/maps/qzyrVZ28jqmrFimd9)
-* [Hangout Places](https://goo.gl/maps/zTzfzdy5GUqa9ynC8) - Bars, Places for hanging out
-* [Sightseeing](https://goo.gl/maps/nHbXMr6bwZEuqbQj6)
-* [Overrated Places](https://goo.gl/maps/EuYxkotdSv6f7UvF6) - Tourist Traps (expensive & bad) 
+* [Poncha Places](https://goo.gl/maps/UeneCyZK2vrS14G1A)
+* [Food Places](https://goo.gl/maps/JYDAiuS4CEgCuJNV9)
+* [Hangouts](https://goo.gl/maps/skpTH7himJ34wa8H9) - Bars, Places for hanging out
+* [Sightseeing](https://goo.gl/maps/xDPzJXHeC4KrPRas8)
+* [Overrated Places](https://goo.gl/maps/jeUPQbipoCJQr9rdA) - Tourist Traps (expensive & bad) 
 
 ### Google Calendars
 Calendars of the "official" Digital Nomads Madeira Community.
