@@ -1,12 +1,12 @@
 # Communities & Groups
-#### Official
+## Official
 The Digital Nomads Madeira [Slack Group](https://digitalnomadsmadeira.slack.com/) is a good start to get in contact with others. Check for events and meetups. Ask for recommendations.
 * Register [here](https://docs.google.com/forms/d/e/1FAIpQLSeWLUGM06LbKKUUeCnK6qr9-751rYbiyKnBkdR099dSAi3gWg/viewform) (free) for getting access to it
 
-#### Inofficial
+## Inofficial
 People like to organize hikes & partying in spontaneous Whatsapp / Facebook groups. So keep your eyes open for invites.
 Some are collected here - but no guarantee that the list is up to date.
-###### Whatsapp Groups
+### Whatsapp Groups
 * [Digital Nomads Madeira ®️](https://chat.whatsapp.com/LlgM8EOJ5sDKWAxI0ZIfaH)
 * [Remote East Coasters](https://chat.whatsapp.com/GQGcX3sa7Zf0MJbwORkjft)
 * [Padel/Tennis](https://chat.whatsapp.com/JhuPyieJG048nBie3KUmS6)
@@ -47,49 +47,49 @@ Some are collected here - but no guarantee that the list is up to date.
 * [Madeira Crypto People ](https://chat.whatsapp.com/FNdnemLR1XlD9KvItyknbJ)
 * [SOMA Breathwork Tribe](https://chat.whatsapp.com/JCvSRnrPdKl8zS7V5Crzlt)
 
-###### Telegram Groups
+### Telegram Groups
 * [Digital Nomads Madeira](https://t.me/joinchat/GVZ4_Q3EPB4hGpoL)
 * [Remote Eastcoasters Madeira](https://t.me/+NmVXQk67osFiM2Vk)
 
 
-###### Facebook Groups
+### Facebook Groups
 * [Madeira Fitness Friends](https://www.facebook.com/groups/804671576962486/?ref=share)
 * [Madeira Islands Cheap Travels](https://www.facebook.com/groups/1619153098366382)
 * [Madeira Expat Community](https://www.facebook.com/groups/expatsinmadeira/permalink/4483167795099758/)
 
-## Transportation
+# Transportation
 Uber is not available on the Island, but there're some alternatives:
 * [Bolt](https://bolt.eu/)
 * [Taxiin](https://www.taxiin.pt/)
 * local buses (the yellow ones)
   * It's cheaper if you buy a Girocard upfront in a Kiosk / Tabacaria
 
-## Housing
+# Housing
 Housing, Accommodations, Real Estate
 
-### Platforms
+## Platforms
 * [idealista](https://www.idealista.pt/en/arrendar-casas/madeira-ilha/mapa)
 * [Flatio](https://www.flatio.com/s/Madeira_Island?latLng=32.3861374,-17.5032303,33.1352774,-16.4157143&zoom=10)
 
-### Real-Estate companies
+## Real-Estate companies
 Local companies that offer flats for rental
 <TBD>
 
 
-## Hikes- & Outdoor activities
-### Levadas
+# Hikes- & Outdoor activities
+## Levadas
 * https://walkmeguide.com/en/10-best-hiking-trails/
 
-### Hikes
+## Hikes
 * ...
 
-### App recommendations
+## App recommendations
 * http://walkmeguide.com/en/ - local / madeirian hiking app
 * https://www.alltrails.com/ - international hiking app
 
 
-## Miscellaneous
-### Google Maps Lists
+# Miscellaneous
+## Google Maps Lists
 These lists are crowd sourced by Nomads for Nomads. Feel free to contribute, as well. =)
 * [Poncha Places](https://goo.gl/maps/UeneCyZK2vrS14G1A)
 * [Food Places](https://goo.gl/maps/JYDAiuS4CEgCuJNV9)
@@ -97,13 +97,13 @@ These lists are crowd sourced by Nomads for Nomads. Feel free to contribute, as 
 * [Sightseeing](https://goo.gl/maps/xDPzJXHeC4KrPRas8)
 * [Overrated Places](https://goo.gl/maps/jeUPQbipoCJQr9rdA) - Tourist Traps (expensive & bad) 
 
-### Google Calendars
+## Google Calendars
 Calendars of the "official" Digital Nomads Madeira Community.
 * [Activities Funchal Area](https://calendar.google.com/calendar/embed?src=gv9j3837lco171eq7c7e30hlco%40group.calendar.google.com&ctz=Europe%2FBerlin)
 * [Activities Ponta Do Sol / Calheta](https://calendar.google.com/calendar/embed?src=tp9232kphb6bv81giusismq10c%40group.calendar.google.com&ctz=Europe%2FBerlin)
 
-## Rentals
-### Cars
+# Rentals
+## Cars
 Local rental companies
 * [Five Rent a Car](https://www.five-rentacar.com/pt/)
   * Small and nice rental service
@@ -114,12 +114,12 @@ Local rental companies
   * Small and nice rental service - really nice people
   * They deliver also the car to your flat & pick it also up there, if you want
 
-## Surfing
+# Surfing
 * [Surf School & Equipment](https://www.surfingmadeira.com/services-1) - they also transport you to the surf spots from Funchal
 * [Live Webcams](https://www.youtube.com/c/MadeiraWebLive) (e.g. for checking the surfing weather)
 * [Surf Forcast](https://www.surf-forecast.com/breaks/Fajada-Areia/forecasts/latest)
 
 
-## Links
+# Links
 * Digital Nomads Madeira Island [Homepage](https://digitalnomads.startupmadeira.eu/)
 * [Covid News](https://www.visitmadeira.pt/en-gb/useful-info/corona-virus-(covid-19)/information-to-visitors-(covid-19) )
