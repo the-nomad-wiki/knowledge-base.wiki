@@ -136,7 +136,7 @@ Local rental companies
 3. Praia da Alagoa
 4. Maiata
 
-### Webcams
+## Webcams
 For surfing & hiking
 * [Webcamtaxi (Madeira)](https://www.webcamtaxi.com/en/portugal/madeira.html)
 * [YT Live Webcams](https://www.youtube.com/c/MadeiraWebLive) (e.g. for checking the surfing weather)
