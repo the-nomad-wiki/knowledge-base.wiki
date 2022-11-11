@@ -116,8 +116,13 @@ Local rental companies
 
 # Surfing
 * [Surf School & Equipment](https://www.surfingmadeira.com/services-1) - they also transport you to the surf spots from Funchal
-* [Live Webcams](https://www.youtube.com/c/MadeiraWebLive) (e.g. for checking the surfing weather)
+
 * [Surf Forcast](https://www.surf-forecast.com/breaks/Fajada-Areia/forecasts/latest)
+### Webcams
+For surfing & hiking
+[Webcamtaxi (Madeira)](https://www.webcamtaxi.com/en/portugal/madeira.html)
+* [YT Live Webcams](https://www.youtube.com/c/MadeiraWebLive) (e.g. for checking the surfing weather)
+* [Madeira Web](https://www.madeira-web.com/en/webcams.html)
 
 
 # Links
