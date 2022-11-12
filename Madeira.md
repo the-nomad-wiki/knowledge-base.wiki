@@ -81,7 +81,7 @@ Housing, Accommodations, Real Estate
 
 ## Real-Estate companies
 Local companies that offer flats for rental
-<TBD>
+* [Madeira Legacy](https://www.idealista.pt/en/pro/madeira-legacy/arrendar-casas/) - usually a bit more pricier
 
 
 # Hikes- & Outdoor activities
