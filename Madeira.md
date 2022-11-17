@@ -82,8 +82,10 @@ Housing, Accommodations, Real Estate
 
 ## Real-Estate companies
 Local companies that offer flats for rental
-* [Madeira Legacy](https://www.idealista.pt/en/pro/madeira-legacy/arrendar-casas/) - usually a bit more pricier
-
+* Madeira Legacy - usually a bit more pricier
+  * [Idealista](https://www.idealista.pt/en/pro/madeira-legacy/arrendar-casas/)
+  * [Homepage](https://madeira-legacy.com/)
+* [Remax](https://www.remax.pt/comprar/apartamento/funchal)
 
 # Hikes- & Outdoor activities
 ## Levadas
