@@ -86,6 +86,7 @@ Local companies that offer flats for rental
   * [Idealista](https://www.idealista.pt/en/pro/madeira-legacy/arrendar-casas/)
   * [Homepage](https://madeira-legacy.com/)
 * [Remax](https://www.remax.pt/comprar/apartamento/funchal)
+* [Imoregional](https://www.imoregional.com/en-gb/properties)
 
 # Hikes- & Outdoor activities
 ## Levadas
