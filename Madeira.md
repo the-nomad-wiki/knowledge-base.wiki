@@ -64,6 +64,7 @@ Uber is not available on the Island, but there're some alternatives:
 * [Taxiin](https://www.taxiin.pt/)
 * local buses (the yellow ones)
   * It's cheaper if you buy a Girocard upfront in a Kiosk / Tabacaria
+* [Pico Transfer](https://www.picotransfers.com/transfers/sunrise-transfer-arieiro-ruivo-teixeira/)
 
 # Housing
 Housing, Accommodations, Real Estate
