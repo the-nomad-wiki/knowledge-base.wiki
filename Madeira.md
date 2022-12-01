@@ -7,6 +7,9 @@ The Digital Nomads Madeira [Slack Group](https://digitalnomadsmadeira.slack.com/
 People like to organize hikes & partying in spontaneous Whatsapp / Facebook groups. So keep your eyes open for invites.
 Some are collected here - but no guarantee that the list is up to date.
 ### Whatsapp Groups
+
+* [Madeira](https://chat.whatsapp.com/I8tkqU0ypdpLSVgbxotySS) - Community Group (contains other subgroups)
+
 * [Digital Nomads Madeira ®️](https://chat.whatsapp.com/LlgM8EOJ5sDKWAxI0ZIfaH)
 * [Remote East Coasters](https://chat.whatsapp.com/GQGcX3sa7Zf0MJbwORkjft)
 * [Purple Friday Lifts](https://chat.whatsapp.com/J9l1GUjD7P04LlIqrZlaU7)
